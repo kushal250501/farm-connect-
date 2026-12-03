@@ -1,0 +1,166 @@
+[
+  {
+    "dir": "categories",
+    "name": "honey",
+    "query": "honey jar wooden dipper",
+    "title": "File:Pot et Cuillère à miel.JPG",
+    "bytes": 486170
+  },
+  {
+    "dir": "categories",
+    "name": "jam",
+    "query": "fruit jam jars homemade",
+    "title": "File:Homemade Jams (Unsplash).jpg",
+    "bytes": 441887
+  },
+  {
+    "dir": "categories",
+    "name": "cheese",
+    "queries": [
+      "cheese wheel wooden board",
+      "french cheese platter"
+    ],
+    "title": "File:Cheese platter, french style (42231088730).jpg",
+    "bytes": 749880
+  },
+  {
+    "dir": "categories",
+    "name": "bread",
+    "queries": [
+      "baguette bread basket",
+      "sourdough bread loaf"
+    ],
+    "title": "File:Weißbrot und aufgeschnittene Laugenstangen.JPG",
+    "bytes": 548989
+  },
+  {
+    "dir": "categories",
+    "name": "syrup",
+    "queries": [
+      "fruit syrup bottle",
+      "maple syrup bottle"
+    ],
+    "title": "File:Foto sirupy.jpg",
+    "bytes": 90315
+  },
+  {
+    "dir": "categories",
+    "name": "beer",
+    "queries": [
+      "beer glass pub",
+      "craft beer bottles"
+    ],
+    "title": "File:Duff BEER in Madrid.jpg",
+    "bytes": 688956
+  },
+  {
+    "dir": "categories",
+    "name": "flowers",
+    "queries": [
+      "flower bouquet fresh",
+      "wildflower bunch"
+    ],
+    "title": "File:(Zazu, Quito) front entrance fresh flowers.JPG",
+    "bytes": 1726982
+  },
+  {
+    "dir": "categories",
+    "name": "fruit",
+    "queries": [
+      "fresh fruit market stall",
+      "fruit basket"
+    ],
+    "title": "File:20-11-2009, Fresh fruit and Vegtable stall, municipal market, Olhão (1).JPG",
+    "bytes": 916674
+  },
+  {
+    "dir": "hero",
+    "name": "market-stall",
+    "queries": [
+      "farmers market produce stall",
+      "outdoor market vegetables France"
+    ],
+    "title": "File:Indianapolis Farmers' Market, 1901.jpg",
+    "bytes": 169439
+  },
+  {
+    "dir": "hero",
+    "name": "orchard-sunset",
+    "queries": [
+      "orchard sunset trees",
+      "vineyard sunset France"
+    ],
+    "title": "File:Purples and Greens (8294404859).jpg",
+    "bytes": 517803
+  },
+  {
+    "dir": "producers",
+    "name": "apiary",
+    "queries": [
+      "beekeeper apiary beehives",
+      "bee hives field"
+    ],
+    "title": "File:2571 NRCS projects (39165707451).jpg",
+    "bytes": 1395334
+  },
+  {
+    "dir": "producers",
+    "name": "goat-dairy",
+    "queries": [
+      "goat farm dairy",
+      "goats pasture France"
+    ],
+    "title": "File:Susya goats farm & dairy - Daroma 06.jpg",
+    "bytes": 475155
+  },
+  {
+    "dir": "producers",
+    "name": "bakery",
+    "queries": [
+      "traditional bakery bread oven",
+      "boulangerie France"
+    ],
+    "title": "File:Cabbage loaves pelle Faîs'sie d'Cidre 2007 b.jpg",
+    "bytes": 1186704
+  },
+  {
+    "dir": "producers",
+    "name": "fruit-orchard",
+    "queries": [
+      "fruit orchard trees",
+      "apple orchard rows"
+    ],
+    "title": "File:Rottenburg a.N. - Wurmlingen - Kapellenberg - Ansicht von OSO im April mit Gegenlicht.jpg",
+    "bytes": 892393
+  },
+  {
+    "dir": "hero",
+    "name": "market-stall",
+    "queries": [
+      "fresh vegetables market stall colourful",
+      "farmers market fruit stand"
+    ],
+    "title": "File:Plums at a fruit stand.jpg",
+    "bytes": 534047
+  },
+  {
+    "dir": "producers",
+    "name": "flower-field",
+    "queries": [
+      "lavender field purple",
+      "colourful flower field"
+    ],
+    "title": "File:Snowshil-Lavender.jpg",
+    "bytes": 1165471
+  },
+  {
+    "dir": "producers",
+    "name": "jam-kitchen",
+    "queries": [
+      "jam jars shelf pantry",
+      "preserves jars pantry"
+    ],
+    "title": "File:New Mexico. Mrs. Fidel Romero Proudly Exhibits Her Canned Food. (Two Women Standing in a Kitchen Pantry. Pantry Contains Preserved Fruits and Vegatables.) 1946 (4546092248).jpg",
+    "bytes": 564413
+  }
+]
